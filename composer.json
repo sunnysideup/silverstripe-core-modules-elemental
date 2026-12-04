@@ -3,20 +3,20 @@
   "type": "silverstripe-recipe",
   "description": "Core modules for Silverstripe CMS for Elemental",
   "require": {
-    "dnadesign/silverstripe-elemental": "^6.0",
-    "dnadesign/silverstripe-elemental-userforms": "^5.0",
-    "sunnysideup/core-modules": "dev-main",
-    "sunnysideup/silverstripe-elemental-modeladmin": "dev-main",
-    "sunnysideup/elemental-edit-me-button": "dev-main",
-    "sunnysideup/elemental-switch-tabs": "dev-main",
-    "sunnysideup/elemental-template": "dev-main",
-    "sunnysideup/preview-all-elements": "dev-main",
-    "sunnysideup/remove-orphaned-elementals": "dev-main",
-    "dnadesign/silverstripe-elemental-virtual": "*",
     "silverstripe/framework": "^6.3.10"
   },
   "suggest": {
-    "maxime-rainville/anyfield": "Removed by the Silverstripe 6 upgrade, not compatible yet (no-compatible-stable-release). Was ^0.1 in require. Fix it by hand, then run: composer require maxime-rainville/anyfield:^0.1"
+    "maxime-rainville/anyfield": "Removed by the Silverstripe 6 upgrade, not compatible yet (no-compatible-stable-release). Was ^0.1 in require. Fix it by hand, then run: composer require maxime-rainville/anyfield:^0.1",
+    "dnadesign/silverstripe-elemental": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was ^6.0 in require. Fix it by hand, then run: composer require dnadesign/silverstripe-elemental:^6.0",
+    "dnadesign/silverstripe-elemental-userforms": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was ^5.0 in require. Fix it by hand, then run: composer require dnadesign/silverstripe-elemental-userforms:^5.0",
+    "sunnysideup/core-modules": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/core-modules:dev-main",
+    "sunnysideup/silverstripe-elemental-modeladmin": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/silverstripe-elemental-modeladmin:dev-main",
+    "sunnysideup/elemental-edit-me-button": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/elemental-edit-me-button:dev-main",
+    "sunnysideup/elemental-switch-tabs": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/elemental-switch-tabs:dev-main",
+    "sunnysideup/elemental-template": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/elemental-template:dev-main",
+    "sunnysideup/preview-all-elements": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/preview-all-elements:dev-main",
+    "sunnysideup/remove-orphaned-elementals": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was dev-main in require. Fix it by hand, then run: composer require sunnysideup/remove-orphaned-elementals:dev-main",
+    "dnadesign/silverstripe-elemental-virtual": "Moved to \"suggest\" by the upgrader because composer could not resolve it (it can not be installed together with the other requirements). Was * in require. Fix it by hand, then run: composer require dnadesign/silverstripe-elemental-virtual:*"
   },
   "license": "BSD-3-Clause",
   "authors": [
